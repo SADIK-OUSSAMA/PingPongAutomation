@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.rule:Function xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.rule="http://ilog.rules.studio/model/rule.ecore">
+  <name>InsertObjects</name>
+  <uuid>7166bf9b-8691-42ed-89ca-d190cf4b90b7</uuid>
+  <definition><![CDATA[System.out.println("Inserting the balls");
+insert new balls.Ball("1", "Ping");
+insert new balls.Ball("2", "Ping");]]></definition>
+  <imports>import balls.Ball;</imports>
+</ilog.rules.studio.model.rule:Function>

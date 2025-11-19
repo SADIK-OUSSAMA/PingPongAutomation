@@ -1,0 +1,11 @@
+# Vocabulary Properties
+uuid = 539a1ff5-7cd9-4af2-ad3e-b03e96c8584e
+
+# balls.Ball
+balls.Ball#concept.label = ball
+balls.Ball.name#phrase.action = set the name of {this} to {name}
+balls.Ball.name#phrase.navigation = {name} of {this}
+balls.Ball.numberOfHits#phrase.action = set the number of hits of {this} to {number of hits}
+balls.Ball.numberOfHits#phrase.navigation = {number of hits} of {this}
+balls.Ball.sound#phrase.action = set the sound of {this} to {sound}
+balls.Ball.sound#phrase.navigation = {sound} of {this}

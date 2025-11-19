@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<com.ibm.rules.studio.model.decisionservice:Operation xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:com.ibm.rules.studio.model.decisionservice="http://com.ibm.rules.studio/model/decisionservice.ecore" xmlns:ilog.rules.studio.model.query.extractor="http://ilog.rules.studio/model/query/extractor.ecore" rulesetName="BallsOp" usingRuleflow="true" ruleflowName="RuleFlow" targetRuleProjectName="PingPongRules">
+  <name>BallsOp</name>
+  <uuid>101545e9-2d72-4828-a64c-0501ffe0d623</uuid>
+  <ruleflow href="../rules/RuleFlow.rfl#7b404efb-2134-428a-99a2-cf54f494f317"/>
+  <extractor xsi:type="ilog.rules.studio.model.query.extractor:QueryExtractor" name="BallsOp_extractor" validator="Default Validator"/>
+  <targetRuleProject href="../../PingPongRules#505f83f0-426d-47ca-bc4b-ec79f5785e9d"/>
+</com.ibm.rules.studio.model.decisionservice:Operation>

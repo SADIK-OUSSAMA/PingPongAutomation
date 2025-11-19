@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ilog.rules.studio.model.brl:ActionRule xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:ilog.rules.studio.model.brl="http://ilog.rules.studio/model/brl.ecore">
+  <name>PING</name>
+  <uuid>c40c49ab-5d2a-46f7-bf04-9ca79b2bf1eb</uuid>
+  <priority>100</priority>
+  <locale>en_US</locale>
+  <definition><![CDATA[definitions
+    set 'the ball' to a ball;
+
+if
+    the sound of 'the ball' is "Ping" and
+    the name of 'the ball' is "1" and
+    the number of hits of 'the ball' is less than 10
+then
+    print "number 1";
+    set the sound of 'the ball' to "Pong";
+    set the number of hits of 'the ball' to the number of hits of 'the ball' + 1;
+
+]]></definition>
+</ilog.rules.studio.model.brl:ActionRule>
